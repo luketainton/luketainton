@@ -32,10 +32,10 @@
 
 ### 📋 Latest GitHub Activity
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#2](https://github.com/luketainton/repos_labmcp/pull/2) in [luketainton/repos_labmcp](https://github.com/luketainton/repos_labmcp)
-2. ❌ Closed PR [#1](https://github.com/luketainton/repos_labmcp/pull/1) in [luketainton/repos_labmcp](https://github.com/luketainton/repos_labmcp)
-3. ❌ Closed PR [#2](https://github.com/luketainton/repos_PwnedPW-Rust/pull/2) in [luketainton/repos_PwnedPW-Rust](https://github.com/luketainton/repos_PwnedPW-Rust)
-4. ❌ Closed PR [#3](https://github.com/luketainton/luke_rsu/pull/3) in [luketainton/luke_rsu](https://github.com/luketainton/luke_rsu)
+1. ℹ️ Assigned issue [#6](https://github.com/luketainton/status/issues/6) in [luketainton/status](https://github.com/luketainton/status)
+2. ℹ️ Labeled issue [#6](https://github.com/luketainton/status/issues/6) in [luketainton/status](https://github.com/luketainton/status)
+3. ℹ️ Labeled issue [#6](https://github.com/luketainton/status/issues/6) in [luketainton/status](https://github.com/luketainton/status)
+4. ❗ Opened issue [#6](https://github.com/luketainton/status/issues/6) in [luketainton/status](https://github.com/luketainton/status)
 5. ℹ️ Labeled issue [#4](https://github.com/luketainton/status/issues/4) in [luketainton/status](https://github.com/luketainton/status)
 <!--END_SECTION:activity-->
 
