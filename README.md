@@ -32,11 +32,11 @@
 
 ### 📋 Latest GitHub Activity
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#6](https://github.com/luketainton/status/issues/6#issuecomment-7530551468) in [luketainton/status](https://github.com/luketainton/status)
-2. 🔒 Closed issue [#6](https://github.com/luketainton/status/issues/6) in [luketainton/status](https://github.com/luketainton/status)
-3. ℹ️ Assigned issue [#6](https://github.com/luketainton/status/issues/6) in [luketainton/status](https://github.com/luketainton/status)
-4. ℹ️ Labeled issue [#6](https://github.com/luketainton/status/issues/6) in [luketainton/status](https://github.com/luketainton/status)
-5. ℹ️ Labeled issue [#6](https://github.com/luketainton/status/issues/6) in [luketainton/status](https://github.com/luketainton/status)
+1. ℹ️ Assigned issue [#7](https://github.com/luketainton/status/issues/7) in [luketainton/status](https://github.com/luketainton/status)
+2. ℹ️ Labeled issue [#7](https://github.com/luketainton/status/issues/7) in [luketainton/status](https://github.com/luketainton/status)
+3. ℹ️ Labeled issue [#7](https://github.com/luketainton/status/issues/7) in [luketainton/status](https://github.com/luketainton/status)
+4. ❗ Opened issue [#7](https://github.com/luketainton/status/issues/7) in [luketainton/status](https://github.com/luketainton/status)
+5. 🗣 Commented on [#6](https://github.com/luketainton/status/issues/6#issuecomment-7530551468) in [luketainton/status](https://github.com/luketainton/status)
 <!--END_SECTION:activity-->
 
 ---
