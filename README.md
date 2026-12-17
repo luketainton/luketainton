@@ -32,8 +32,8 @@
 
 ### 📋 Latest GitHub Activity
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#411](https://github.com/ChrispyBacon-dev/DockFlare/issues/411) in [ChrispyBacon-dev/DockFlare](https://github.com/ChrispyBacon-dev/DockFlare)
-2. 🔒 Closed issue [#7](https://github.com/luketainton/status/issues/7) in [luketainton/status](https://github.com/luketainton/status)
+1. ❗ Opened issue [#987](https://github.com/databasus/databasus/issues/987) in [databasus/databasus](https://github.com/databasus/databasus)
+2. ❗ Opened issue [#411](https://github.com/ChrispyBacon-dev/DockFlare/issues/411) in [ChrispyBacon-dev/DockFlare](https://github.com/ChrispyBacon-dev/DockFlare)
 3. ℹ️ Assigned issue [#7](https://github.com/luketainton/status/issues/7) in [luketainton/status](https://github.com/luketainton/status)
 4. ℹ️ Labeled issue [#7](https://github.com/luketainton/status/issues/7) in [luketainton/status](https://github.com/luketainton/status)
 5. ℹ️ Labeled issue [#7](https://github.com/luketainton/status/issues/7) in [luketainton/status](https://github.com/luketainton/status)
